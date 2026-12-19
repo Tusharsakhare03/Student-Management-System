@@ -50,21 +50,6 @@ With it you can **add, view, update and delete** student records through a REST 
  
 ---
  
-## 🗃️ Database Design
- 
-```mermaid
-erDiagram
-    STUDENT {
-        bigint id PK "Auto-generated"
-        varchar first_name
-        varchar last_name
-        varchar email
-        varchar course
-    }
-```
- 
----
- 
 ## 📂 Project Structure
  
 ```
